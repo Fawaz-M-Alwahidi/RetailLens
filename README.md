@@ -95,5 +95,4 @@ The second command optionally writes data/synthetic.csv. The dashboard does not 
 
 **Fawaz Mohammed Alwahidi** · [Fawaz-M-Alwahidi](https://github.com/Fawaz-M-Alwahidi)
 
-No software license has been assigned. Dependencies retain their own licenses.
 
