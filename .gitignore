@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env*
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+data/raw/
+data/processed/*
+data/*.csv
+.vscode/
+.idea/
