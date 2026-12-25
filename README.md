@@ -43,7 +43,7 @@ Order Date,Order ID,Customer ID,Country,Product Name,Quantity,Sales,Profit,Stock
 | Product or Product Name | Use a consistent label per item. Product ID is a fallback |
 | Quantity or Qty | Nonzero signed units. Returns need negative quantities and sales |
 | Sales or Unit Price | Net sales take precedence. If omitted, quantity × unit price is used |
-| Order ID | Missing IDs default to a separate order per line |
+| Order ID | Optional column. If omitted, each row is treated as a separate order; if supplied, every row must have a nonblank ID. |
 | Customer ID | Optional. Missing IDs are excluded from profiles |
 | Country | Optional. Missing markets appear as Unknown |
 | Profit, Stock, Supplier, Category | Optional. Stock uses the last observed product snapshot |
