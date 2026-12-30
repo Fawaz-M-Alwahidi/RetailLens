@@ -28,7 +28,7 @@ Open the URL printed by Streamlit. The first run generates a million rows and fi
 
 ## Bring your own sales
 
-Use a UTF-8 comma-separated CSV or the first sheet of an XLSX workbook. Upload one currency at a time. The currency selector changes labels only. Files are processed in the Streamlit session without writing an upload to the project. Use anonymous customer IDs. The input limits are 150 MB, one million rows and 200 MB of expanded workbook contents.
+Use a UTF-8 comma-separated CSV or the first sheet of an XLSX workbook. Upload one currency at a time. The currency selector changes labels only. Files are processed in the Streamlit session without writing an upload to the project. Use anonymous customer IDs. The input limits are 150 MB, one million rows and 200 MB of expanded workbook contents. Every supplied numeric column (Quantity, Sales, Unit Price, Profit or Stock) must contain finite numbers in every row; omit unused optional numeric columns rather than leaving blank cells.
 
 ```csv
 Order Date,Order ID,Customer ID,Country,Product Name,Quantity,Sales,Profit,Stock
